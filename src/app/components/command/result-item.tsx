@@ -1,4 +1,5 @@
 import { Pause, Play } from 'lucide-react'
+import { ExternalBadge } from '@/app/components/external-badge'
 import Image from '@/app/components/image'
 import { ImageLoader } from '@/app/components/image-loader'
 import { Button } from '@/app/components/ui/button'
@@ -11,6 +12,7 @@ interface ResultItemProps {
   artist: string
   onClick: () => void
   isPlaying?: boolean
+  isExternal?: boolean
 }
 
 export function ResultItem({
@@ -20,6 +22,7 @@ export function ResultItem({
   artist,
   onClick,
   isPlaying = false,
+  isExternal,
 }: ResultItemProps) {
   return (
     <div className="flex w-full justify-between items-center">
@@ -35,10 +38,11 @@ export function ResultItem({
             />
           )}
         </ImageLoader>
-        <div className="flex flex-col justify-center w-full">
-          <span className="font-medium text-sm truncate w-[370px]">
-            {title}
-          </span>
+        <div className="flex flex-col justify-center w-full min-w-0">
+          <div className="flex items-center gap-1">
+            <span className="font-medium text-sm truncate">{title}</span>
+            <ExternalBadge isExternal={isExternal} />
+          </div>
           <span className="text-xs text-muted-foreground">{artist}</span>
         </div>
       </div>

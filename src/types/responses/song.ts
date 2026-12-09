@@ -86,6 +86,7 @@ export interface ISong {
   contributors?: IContributor[]
   displayComposer?: string
   explicitStatus?: string
+  isExternal?: boolean
 }
 
 export interface SongList {
