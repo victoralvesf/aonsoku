@@ -16,6 +16,7 @@ export interface IArtist {
   musicBrainzId?: string
   sortName?: string
   roles?: string[]
+  isExternal?: boolean
   album?: Albums[]
 }
 
@@ -26,6 +27,7 @@ export interface ISimilarArtist {
   coverArt: string
   artistImageUrl: string
   starred?: string
+  isExternal?: boolean
 }
 
 export interface ArtistResponse extends SubsonicResponse<{ artist: IArtist }> {}

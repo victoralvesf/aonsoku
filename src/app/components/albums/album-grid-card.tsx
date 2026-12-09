@@ -1,5 +1,6 @@
 import clsx from 'clsx'
 import { memo } from 'react'
+import { ExternalBadge } from '@/app/components/external-badge'
 import { EqualizerBars } from '@/app/components/icons/equalizer-bars'
 import { ImageLoader } from '@/app/components/image-loader'
 import { PreviewCard } from '@/app/components/preview-card/card'
@@ -59,6 +60,7 @@ function AlbumCard({ album }: AlbumCardProps) {
           >
             {album.name}
           </PreviewCard.Title>
+          <ExternalBadge isExternal={album.isExternal} />
         </div>
         <PreviewCard.Subtitle
           enableLink={album.artistId !== undefined}

@@ -81,6 +81,7 @@ function SongResultItem({ song, runCommand }: SongResultItemProps) {
         artist={song.artist}
         onClick={handlePlayButton}
         isPlaying={isSongPlaying}
+        isExternal={song.isExternal}
       />
     </CommandItem>
   )

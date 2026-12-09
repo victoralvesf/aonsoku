@@ -1,4 +1,5 @@
 import clsx from 'clsx'
+import { ExternalBadge } from '@/app/components/external-badge'
 import { EqualizerBars } from '@/app/components/icons/equalizer-bars'
 import { ImageLoader } from '@/app/components/image-loader'
 import { PreviewCard } from '@/app/components/preview-card/card'
@@ -59,6 +60,7 @@ export function RelatedArtistCard({ artist }: RelatedArtistCardProps) {
           >
             {artist.name}
           </PreviewCard.Subtitle>
+          <ExternalBadge isExternal={artist.isExternal} />
         </div>
       </PreviewCard.InfoWrapper>
     </PreviewCard.Root>

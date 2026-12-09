@@ -93,6 +93,7 @@ function AlbumResultItem({ album, runCommand }: AlbumResultItemProps) {
         artist={album.artist}
         onClick={handlePlayAlbum}
         isPlaying={isAlbumPlaying}
+        isExternal={album.isExternal}
       />
     </CommandItem>
   )

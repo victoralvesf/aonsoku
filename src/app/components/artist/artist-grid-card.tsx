@@ -1,6 +1,7 @@
 import clsx from 'clsx'
 import { memo } from 'react'
 import { useTranslation } from 'react-i18next'
+import { ExternalBadge } from '@/app/components/external-badge'
 import { EqualizerBars } from '@/app/components/icons/equalizer-bars'
 import { ImageLoader } from '@/app/components/image-loader'
 import { PreviewCard } from '@/app/components/preview-card/card'
@@ -62,6 +63,7 @@ function ArtistCard({ artist }: ArtistCardProps) {
           >
             {artist.name}
           </PreviewCard.Title>
+          <ExternalBadge isExternal={artist.isExternal} />
         </div>
         <PreviewCard.Subtitle enableLink={false}>
           {t('artist.info.albumsCount', {

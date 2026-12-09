@@ -82,6 +82,7 @@ function ArtistResultItem({ artist, runCommand }: ArtistResultItemProps) {
         })}
         onClick={handlePlayArtistRadio}
         isPlaying={isArtistPlaying}
+        isExternal={artist.isExternal}
       />
     </CommandItem>
   )
