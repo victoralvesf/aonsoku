@@ -48,7 +48,7 @@
     "dark": "Oscuro",
     "system": "Predeterminado del sistema",
     "black": "Blanco y Negro",
-    "one-dark": "Oscuro",
+    "one-dark": "Uno Oscuro",
     "noctis-lilac": "Noctis Lilac",
     "material-theme": "Material Theme",
     "monokai-pro": "Monokai Pro",
@@ -230,8 +230,10 @@
       "streak": "Racha",
       "streakValue_one": "{{count}} día",
       "streakValue_other": "{{count}} días",
+      "streakValue_many": "Más de {{count}} días",
       "streakBest_one": "Mejor {{count}} día",
-      "streakBest_other": "Mejor {{count}} días"
+      "streakBest_other": "Mejor {{count}} días",
+      "streakBest_many": "Más de {{count}} días mejores"
     },
     "genres": {
       "title": "Géneros",
@@ -537,13 +539,20 @@
       "play": "Reproducir / Pausar",
       "shuffle": "Aleatorio",
       "lowerVolume": "Bajar volumen",
-      "raiseVolume": "Subir volumen"
+      "raiseVolume": "Subir volumen",
+      "toggleFullscreen": "Alternar pantalla completa"
     },
     "navigation": {
       "label": "Navegación"
     },
     "sidebar": {
       "toggle": "Conmutar barra lateral"
+    },
+    "zoom": {
+      "label": "Zoom",
+      "in": "Ampliar",
+      "out": "Reducir",
+      "reset": "Restablecer zoom"
     }
   },
   "songInfo": {
@@ -688,7 +697,8 @@
       "language": "Lenguaje & Región",
       "privacy": "Privacidad & Seguridad",
       "accounts": "Cuentas",
-      "desktop": "Aplicación de Escritorio"
+      "desktop": "Aplicación de Escritorio",
+      "accessibility": "Accesibilidad"
     },
     "appearance": {
       "general": {
@@ -873,6 +883,16 @@
         "tray": {
           "label": "Minimizar a bandeja",
           "info": "Cuando está habilitada, la aplicación se minimizará a la bandeja del sistema en lugar de cerrarse al pulsar en el botón de cerrar."
+        }
+      }
+    },
+    "accessibility": {
+      "visual": {
+        "group": "Visual",
+        "description": "Controla el tamaño y el espaciado de la interfaz.",
+        "zoom": {
+          "label": "Nivel de zoom",
+          "info": "Ajusta el tamaño de la interfaz. También puedes cambiarlo con {{key}} +/-."
         }
       }
     }
