@@ -12,7 +12,8 @@
     "playlists": "Wiedergabelisten",
     "emptyPlaylist": "Noch keine Wiedergabelisten erstellt",
     "podcasts": "Podcasts",
-    "genres": "Genres"
+    "genres": "Genres",
+    "activity": "Aktivitäten"
   },
   "theme": {
     "nuclear-dark": "Nuclear Dark",
@@ -37,7 +38,9 @@
     "everforest-dark": "Everforest dark",
     "tinacious-design": "Tinacious Design",
     "vue-dark": "Vue Dark",
-    "vim-dark-soft": "Vim Dark Soft"
+    "vim-dark-soft": "Vim Dark Soft",
+    "vesper": "Vesper",
+    "arduino-light": "Arduino Hell"
   },
   "playlist": {
     "form": {
@@ -360,7 +363,8 @@
     "buttons": {
       "play": "{{artist}} Radio abspielen",
       "shuffle": "{{artist}} Radio im Zufallsmodus abspielen",
-      "options": "Weitere Optionen für {{artist}}"
+      "options": "Weitere Optionen für {{artist}}",
+      "radio": "Radio basierend auf {{artist}} starten"
     },
     "radio": {
       "empty": "Keine ähnlichen Titel gefunden, um ein Radio zu starten."
@@ -502,13 +506,20 @@
       "play": "Abspielen / Pause",
       "next": "Zum nächsten springen",
       "raiseVolume": "Lautstärke erhöhen",
-      "lowerVolume": "Lautstärke verringern"
+      "lowerVolume": "Lautstärke verringern",
+      "toggleFullscreen": "Aktiviere Vollbild"
     },
     "navigation": {
       "label": "Navigation"
     },
     "sidebar": {
       "toggle": "Seitenleiste umschalten"
+    },
+    "zoom": {
+      "label": "Zoome",
+      "in": "heran Zoomen",
+      "out": "raus Zoomen",
+      "reset": "Zoom zurücksetzen"
     }
   },
   "songInfo": {
@@ -577,7 +588,8 @@
       "content": "Inhalte",
       "privacy": "Privatsphäre und Sicherheit",
       "accounts": "Konten",
-      "desktop": "Computeranwendung"
+      "desktop": "Computeranwendung",
+      "accessibility": "Barrierefreiheit"
     },
     "audio": {
       "replayGain": {
@@ -685,13 +697,42 @@
       },
       "home": {
         "group": "Startseite",
-        "description": "Passen Sie den Inhalt der Startseite an."
+        "description": "Passen Sie den Inhalt der Startseite an.",
+        "autoScroll": {
+          "label": "Automatisches Scrollen im Karussell aktivieren",
+          "info": "Wenn aktiviert wird das Karussell alle 10 Sekunden weiter scrollen."
+        },
+        "loop": {
+          "label": "Karussell Endlosschleife aktivieren",
+          "info": "Wenn aktiviert, springt das Karussell auf der Startseite nach dem letzten Song zurück zum ersten."
+        }
       },
       "caches": {
         "clearAll": {
           "button": "Alles löschen",
-          "success": "Caches wurde erfolgreich gelöscht."
+          "success": "Caches wurde erfolgreich gelöscht.",
+          "label": "Löscht Caches",
+          "info": "Löscht lokal gespeicherte Lyriks, Album Artwork und Animierte Artwork URLs.",
+          "error": "Fehlgeschlagen einige Caches zu reinigen."
+        },
+        "group": "Caches",
+        "description": "Kontrolliert was die App lokal speichert.",
+        "images": {
+          "label": "Aktiviere Bilder Cache",
+          "info": "Wenn aktiviert, werden Bilder lokal gespeichert, um die Performance zu verbessern."
+        },
+        "lyrics": {
+          "label": "Aktiviere Lyrik Cache",
+          "info": "Wenn aktiviert, sind Lyriks lokal gespeichert damit es schneller lädt bei wiederholenden aufrufen."
+        },
+        "media": {
+          "label": "Aktiviere Medien Cache",
+          "info": "Wenn aktiviert, wird der Browser das Audio speichern. Deaktiviere es damit der Browser jedes mal die Medien holt."
         }
+      },
+      "features": {
+        "group": "Merkmale",
+        "description": "Aktiviere oder Deaktiviere Client Merkmale"
       }
     },
     "accounts": {
@@ -710,6 +751,16 @@
         "tray": {
           "label": "In die Taskleiste minimieren",
           "info": "Wenn diese Option aktiviert ist, wird die Anwendung beim Klicken auf die Schaltfläche „Schließen“ nicht geschlossen, sondern in die Taskleiste minimiert."
+        }
+      }
+    },
+    "accessibility": {
+      "visual": {
+        "group": "Visuell",
+        "description": "Kontrolliere wie groß und verteilt das Interface aussieht.",
+        "zoom": {
+          "label": "Zoom Level",
+          "info": "Passe die Größe des Interfaces an. Du kannst es auch ändern mit {{key}} +/-."
         }
       }
     }
@@ -804,6 +855,41 @@
     "buttons": {
       "shuffleTracks": "Titel zufällig",
       "shuffleAlbums": "Alben zufällig"
+    }
+  },
+  "activity": {
+    "plays": "Spielt gerade",
+    "dailyActivity": "Tägliche Activitäten",
+    "listeningHours": "Zuhörstunden",
+    "peak": "höchste Aktivität",
+    "history": "Hörhistorie vom letzten Jahr",
+    "less": "weniger",
+    "more": "mehr",
+    "recentPlays": "Aktuell spielt",
+    "topAlbums": "Top Albums",
+    "range": {
+      "7d": "7T",
+      "30d": "30T",
+      "90d": "90T",
+      "all": "Alles"
+    },
+    "summary": {
+      "totalPlays": "Totale Abspielungen",
+      "listeningTime": "Hörverlauf",
+      "uniqueArtists": "einzigartige Künstler",
+      "streak": "Serie",
+      "streakValue_one": "{{count}} Tag",
+      "streakValue_other": "{{count}} Tage",
+      "streakBest_one": "Bester {{count}} Tag",
+      "streakBest_other": "Beste {{count}} Tage"
+    },
+    "genres": {
+      "unknown": "Unbekannt",
+      "others": "Andere"
+    },
+    "empty": {
+      "title": "Keine Aktivitäten aktuell",
+      "description": "Spiele ein wenig Musik ab, dann wird hier deine Musik Statistiken angezeigt."
     }
   }
 }
