@@ -18,7 +18,8 @@
     "radios": "Rádiók",
     "podcasts": "Podcastok",
     "genres": "Műfajok",
-    "emptyPlaylist": "Még nincsenek lejátszási listák"
+    "emptyPlaylist": "Még nincsenek lejátszási listák",
+    "activity": "Aktivitás"
   },
   "menu": {
     "language": "Nyelv",
@@ -148,7 +149,8 @@
       "pause": "{{name}} szüneteltetése",
       "shuffle": "{{name}} lejátszása véletlenszerű sorrendben",
       "like": "{{name}} kedvelése",
-      "dislike": "{{name}} kedvelésének visszavonása"
+      "dislike": "{{name}} kedvelésének visszavonása",
+      "radio": "Rádió indítása a(z) {{name}} alapján"
     },
     "info": {
       "about": "{{name}} névjegye",
@@ -215,7 +217,8 @@
     "buttons": {
       "play": "{{artist}} rádió lejátszása",
       "shuffle": "{{artist}} rádió lejátszása véletlen sorrendben",
-      "options": "Több opció az előadóhoz: {{artist}}"
+      "options": "Több opció az előadóhoz: {{artist}}",
+      "radio": "Rádió indítása a következő alapján: {{artist}}"
     },
     "info": {
       "albumsCount_one": "{{count}} album",
@@ -223,7 +226,10 @@
     },
     "topSongs": "Népszerű",
     "recentAlbums": "Legutóbbi albumok",
-    "relatedArtists": "Hasonló előadók"
+    "relatedArtists": "Hasonló előadók",
+    "radio": {
+      "empty": "Nem találtunk hasonló dalokat a rádió elkezdéséhez."
+    }
   },
   "podcasts": {
     "form": {
@@ -469,7 +475,8 @@
     "goto": {
       "episode": "Ugrás az epizódra",
       "podcast": "Ugrás a podcasthez"
-    }
+    },
+    "startRadio": "Rádió elkezdése"
   },
   "radios": {
     "label": "Rádió",
@@ -575,13 +582,20 @@
       "previous": "Előző",
       "next": "Következő",
       "raiseVolume": "Hangerő növelése",
-      "lowerVolume": "Hangerő csökkentése"
+      "lowerVolume": "Hangerő csökkentése",
+      "toggleFullscreen": "Teljes képernyő"
     },
     "navigation": {
       "label": "Navigáció"
     },
     "sidebar": {
       "toggle": "Oldalsó panel"
+    },
+    "zoom": {
+      "label": "Nagyítás",
+      "in": "Nagyíts",
+      "out": "Kicsinyíts",
+      "reset": "Nagyítás törlése"
     }
   },
   "songInfo": {
@@ -628,7 +642,8 @@
       "content": "Tartalom",
       "accounts": "Fiókok",
       "desktop": "Asztali applikáció",
-      "privacy": "Adatvédelem és biztonság"
+      "privacy": "Adatvédelem és biztonság",
+      "accessibility": "Kisegítő lehetőségek"
     },
     "appearance": {
       "general": {
@@ -774,6 +789,18 @@
           "success": "A gyorsítótárak sikeresen kitörölve.",
           "error": "Nem sikerült néhány gyorsítótárat kitörölni."
         }
+      },
+      "home": {
+        "group": "Kezdőlap",
+        "description": "Állítsd be, hogy a kezdőlapon mik jelenjenek meg.",
+        "autoScroll": {
+          "label": "Kezdőlap atomatikus görgetésének bekapcsolása",
+          "info": "Amikor be van kapcsolva, a kezdőlap 10 másodperc múlva automatikusan elkezd görgetni."
+        },
+        "loop": {
+          "label": "Körhinta-ciklus engedélyezése",
+          "info": "Ha be van kapcsolva, a kezdőlapi körhinta a végére érve visszatér az első dalhoz."
+        }
       }
     },
     "accounts": {
@@ -794,6 +821,16 @@
           "info": "Amikor be van kapcsolva, az app minimalizálva lesz a tárcára, ahelyett, hogy bezáródna, ha a bezárásra kattintasz."
         }
       }
+    },
+    "accessibility": {
+      "visual": {
+        "group": "Látás",
+        "description": "Állítsd be, hogy milyen nagy legyen a felület.",
+        "zoom": {
+          "label": "Nagyítás szintje",
+          "info": "Állítsd be a felület méretét. A {{key}} +/- is használhatod."
+        }
+      }
     }
   },
   "dayjs": {
@@ -811,6 +848,42 @@
       "MM": "%d hónap",
       "y": "1 év",
       "yy": "%d év"
+    }
+  },
+  "activity": {
+    "plays": "Lejátszások",
+    "dailyActivity": "Napi aktivitás",
+    "listeningHours": "Hallgatási órák",
+    "peak": "Csúcs",
+    "history": "Hallgatási előzmény az előző évből",
+    "less": "Kevesebb",
+    "more": "Több",
+    "recentPlays": "Legutóbbi lejátszások",
+    "topAlbums": "Top albumok",
+    "range": {
+      "7d": "7D",
+      "30d": "30D",
+      "90d": "90D",
+      "all": "Mind"
+    },
+    "summary": {
+      "totalPlays": "Összes lejátszások",
+      "listeningTime": "Hallgatási idő",
+      "uniqueArtists": "Egyedi előadók",
+      "streak": "Sorozat",
+      "streakValue_one": "{{count}} nap",
+      "streakValue_other": "{{count}} nap",
+      "streakBest_one": "Legjobb {{count}} nap",
+      "streakBest_other": "Legjobb {{count}} nap"
+    },
+    "genres": {
+      "title": "Műfajok",
+      "unknown": "Ismeretlen",
+      "others": "Mások"
+    },
+    "empty": {
+      "title": "Nincs még aktivitás",
+      "description": "Játssz le egy kis zenét, és az aktivitásod itt meg fog jelenni."
     }
   }
 }
