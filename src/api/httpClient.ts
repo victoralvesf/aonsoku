@@ -150,7 +150,6 @@ export function getSongStreamUrl(
     id,
     maxBitRate,
     format,
-    estimateContentLength: 'true',
     ...(cacheBustToken ? { _cb: cacheBustToken } : {}),
   })
 }

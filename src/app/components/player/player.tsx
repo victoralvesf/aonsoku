@@ -119,15 +119,15 @@ export function Player() {
     if (!audio) return
 
     const audioDuration = Math.floor(audio.duration)
-    const infinityDuration = audioDuration === Infinity
+    const hasFiniteDuration = Number.isFinite(audioDuration)
 
-    if (!infinityDuration) {
+    if (hasFiniteDuration) {
       setCurrentDuration(audioDuration)
     } else if (isSong && song?.duration) {
       setCurrentDuration(song.duration)
     }
 
-    if (isPodcast && infinityDuration && podcast) {
+    if (isPodcast && !hasFiniteDuration && podcast) {
       setCurrentDuration(podcast.duration)
     }
 
